@@ -1,0 +1,8 @@
+name = "gaia-register"
+main = "index.js"
+compatibility_date = "2024-12-01"
+account_id = "6c0140469651854b2e358517371a03d3"
+
+[[kv_namespaces]]
+binding = "GAIA"
+id = "3e093672a55c48678149ebede7f8178a"
