@@ -60,6 +60,16 @@ Five visa types (NOMADE, TERRA, Custodio Local, Academia seals, Visa Solidaria) 
 
 Local mutual-credit ledger: offer/needs matching, credit issuance within council-approved limits, Mercado Gaia integration. Gated by the spec's Puerta 3 quality gate (multisig treasury + 60% local offer).
 
+### Phase 1h — Marketplace Web3 Layer — **$8,000–15,000 USD**
+
+Turns an existing marketplace frontend into a fully web3-functional one on top of the existing stack:
+
+- **Order lifecycle** — listing → order → fulfillment → completion states
+- **Payment rails** — escrow or milestone releases (Safe multisig or a small escrow contract), not tip-style transfers
+- **Reputation hooks** — completion tied to vouches/CCs/flags so trust follows the trade
+- **Pricing logic** — AYNI/HORA-denominated orders alongside fiat display
+- **SEMO interop option** — if SEMO marketplace is used instead of/alongside the own marketplace: API integration layer mapping their catalog/orders to Gaia identity + payments
+
 ## 3. Later phases (roadmap context)
 
 - **Phase 2 — GI3CF/GRID, trusts & offline — $30,000–50,000 USD + hardware at cost**: GRID dashboard, TERRA/GAIABIO land trusts, ESP32/NFC offline nodes, Seeds program completion, quarterly proof-of-reserves.
